@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org/">
+<head>
+    <meta charset="UTF-8">
+    <title>Crear Tarea</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div style="padding-left: 30px">
+        <h3>Crear Tarea</h3>
+        <form action="#" th:action="@{/crear}" th:object="${tarea}"  method="post">
+
+            <input type="text" th:field="*{titulo}" placeholder="descripcion">
+            <button type="submit" class="btn btn-info col-2">Crear</button>
+        </form>
+    </div>
+</body>
+</html>
